@@ -65,7 +65,7 @@
   <h1>Política de Privacidad</h1>
   <p class="meta">
     Fitness Coach AI para Android · <code>com.aifitnesscoach.android</code><br>
-    Última actualización: 24 de septiembre de 2026 · Versión 1.6.9
+    Última actualización: 22 de diciembre de 2026
   </p>
 </header>
 
@@ -82,6 +82,8 @@
 <p>Fitness Coach AI es una aplicación desarrollada de forma independiente por
 Gonzalo Oyola Tapia.</p>
 <p>Contacto: <a href="mailto:oyolatapiagonzalo@gmail.com">oyolatapiagonzalo@gmail.com</a></p>
+<p>El uso de la app se rige además por los
+<a href="terminos/">Términos de uso</a>.</p>
 
 <h2>2. La cámara: lo más importante</h2>
 <ul>
@@ -118,8 +120,8 @@ identidad real.</p>
 <p>Para saber qué partes de la app funcionan y cuáles hay que mejorar usamos
 <strong>Google Analytics for Firebase</strong>. Registra acciones como abrir la
 app, terminar el registro, elegir un coach, empezar, completar o abandonar una
-rutina, ver la pantalla Premium o suscribirse, junto con el objetivo que
-elegiste y si tienes Premium.</p>
+rutina, ver la pantalla de Pro o comprarlo, junto con el objetivo que
+elegiste y si tienes Pro.</p>
 <p>De cada ejercicio se envía <strong>un resumen al terminarlo</strong>:
 repeticiones hechas y objetivo, repeticiones que no contaron, correcciones de
 postura y duración. Nunca una señal por cada repetición.</p>
@@ -131,6 +133,16 @@ de la dirección IP sin guardarla.</p>
 edad, tu peso, tu estatura ni tu correo, y estas estadísticas <strong>no se
 asocian a tu cuenta</strong>. El identificador de publicidad está desactivado:
 no se usan para anuncios ni para seguirte en otras apps.</p>
+
+<h3>Informes de fallos</h3>
+<p>Si la app se cierra de golpe o tiene un error, <strong>Firebase
+Crashlytics</strong> nos envía un informe técnico para poder arreglarlo: en
+qué parte del código falló, el modelo del teléfono, la versión de Android, la
+versión de la app y un identificador aleatorio de instalación. Si falla el
+inicio de sesión con Google, el informe incluye también el código del error y
+el nombre y la firma de la propia app (no datos tuyos).</p>
+<p>Los informes <strong>no llevan</strong> imágenes, puntos del cuerpo, tu
+nombre, tus medidas ni tu correo, y no se usan para publicidad.</p>
 
 <h3>Si creas una cuenta (opcional)</h3>
 <p><strong>La app funciona completa sin cuenta.</strong> Crear una sirve para
@@ -158,11 +170,12 @@ de datos puede leerla.</p>
 alguna vez pides restablecer la contraseña. <strong>No lo usamos para
 publicidad ni para enviarte comunicaciones comerciales.</strong></p>
 
-<p>Puedes cerrar sesión cuando quieras desde Perfil → Configuración.</p>
+<p>Puedes cerrar sesión cuando quieras desde Configuración → <em>Mi cuenta</em> → <em>Cerrar sesión</em>.</p>
 
-<h3>Si te suscribes a Premium (opcional)</h3>
-<p>La app ofrece una suscripción para desbloquear coaches y ejercicios
-adicionales. <strong>El pago lo gestiona Google Play de principio a fin.</strong></p>
+<h3>Si compras Fitness Coach AI Pro (opcional)</h3>
+<p>Pro es un <strong>pago único</strong> que desbloquea todos los coaches y
+ejercicios. No es una suscripción: no se renueva ni se vuelve a cobrar.
+<strong>El pago lo gestiona Google Play de principio a fin.</strong></p>
 <p><strong>Nunca vemos ni recibimos los datos de tu tarjeta</strong>, tu
 dirección de facturación ni tu cuenta de pago. Nosotros no cobramos: cobra
 Google.</p>
@@ -170,18 +183,16 @@ Google.</p>
 <ul>
   <li>El <strong>identificador de la compra</strong> que nos entrega Google
       Play (un código aleatorio, no dice quién eres)</li>
-  <li><strong>Qué plan</strong> compraste y <strong>hasta cuándo</strong> está
-      pagado</li>
+  <li><strong>Qué compraste</strong> y <strong>cuándo</strong></li>
   <li>El identificador anónimo (o tu cuenta, si creaste una) al que
       corresponde</li>
 </ul>
 <p>Ese código se lo enviamos a Google para comprobar que la compra es
-auténtica y que sigue vigente. Sin esa comprobación cualquiera podría
-desbloquear el contenido de pago sin haberlo comprado. La comprobación se
-repite de vez en cuando para detectar cancelaciones y reembolsos.</p>
-<p>Para <strong>cancelar</strong> la suscripción se hace desde Google Play, no
-desde la app: Configuración → <em>Suscripción</em> → <em>Gestionar</em> te
-lleva directamente allí.</p>
+auténtica. Sin esa comprobación cualquiera podría desbloquear el contenido
+de pago sin haberlo comprado. La comprobación se repite de vez en cuando para
+detectar reembolsos.</p>
+<p>Si antes tenías una suscripción mensual o anual, se sigue gestionando y
+cancelando desde Google Play.</p>
 
 <h3>Lo que NO recogemos</h3>
 <ul>
@@ -226,8 +237,8 @@ lleva directamente allí.</p>
     </tr>
     <tr>
       <td><strong>Google Play</strong></td>
-      <td>Solo si te suscribes: cobra el pago y nos confirma si la compra es
-          válida y hasta cuándo</td>
+      <td>Solo si compras Pro: cobra el pago y nos confirma si la compra es
+          válida</td>
       <td>Procesar el cobro (nosotros no manejamos datos de pago) y evitar
           desbloqueos fraudulentos</td>
     </tr>
@@ -236,6 +247,11 @@ lleva directamente allí.</p>
       <td>Las estadísticas de uso anónimas del apartado 3</td>
       <td>Saber qué funciona en la app para mejorarla. No se usan para
           publicidad</td>
+    </tr>
+    <tr>
+      <td><strong>Firebase Crashlytics</strong> (Google LLC)</td>
+      <td>Los informes de fallos del apartado 3</td>
+      <td>Encontrar y arreglar los errores de la app</td>
     </tr>
   </tbody>
 </table>
@@ -278,8 +294,8 @@ coach te habla, pero no te escucha.</p>
     </tr>
     <tr>
       <td><code>com.android.vending.BILLING</code></td>
-      <td>Comprar la suscripción a través de Google Play. No da acceso a
-          ningún dato tuyo.</td>
+      <td>Comprar Pro a través de Google Play. No da acceso a ningún dato
+          tuyo.</td>
     </tr>
   </tbody>
 </table>
@@ -288,28 +304,27 @@ coach te habla, pero no te escucha.</p>
 <h2>8. Cuánto tiempo conservamos tus datos</h2>
 <p>Mientras uses la app. Si pides la eliminación, se borran de nuestros
 servidores.</p>
-<p>El registro de tu suscripción se borra junto con el resto de tus datos si
+<p>El registro de tu compra de Pro se borra junto con el resto de tus datos si
 pides la eliminación. El comprobante de la compra sigue existiendo en
-<strong>Google Play</strong>, que es quien cobra: ahí puedes consultarlo,
-cancelar o pedir un reembolso, y eso no depende de nosotros.</p>
-<p>Ten en cuenta que <strong>borrar tus datos no cancela la
-suscripción</strong>: son cosas distintas y la cancelación se hace en Google
-Play.</p>
+<strong>Google Play</strong>, que es quien cobra: ahí puedes consultarlo o
+pedir un reembolso, y eso no depende de nosotros.</p>
 <p>El detalle de las <strong>estadísticas de uso</strong> se borra solo en un
 máximo de 14 meses; lo que queda después son totales que no permiten
-identificar a nadie.</p>
+identificar a nadie. Los <strong>informes de fallos</strong> se borran solos a
+los 90 días.</p>
 
 <h2>9. Cómo borrar tus datos</h2>
-<p><strong>Desde la app:</strong> Perfil → Configuración → <em>Borrar
-historial</em> elimina tus entrenamientos guardados.</p>
-<p><strong>Todo, incluida tu cuenta y la copia en la nube:</strong> Perfil →
-Configuración → <em>Borrar todos mis datos</em>. Elimina tu perfil, tu
-historial, tus marcas y el registro de tu suscripción del teléfono y de la
-nube, cierra tu sesión y desvincula tu cuenta de Google. La app queda como
-recién instalada.</p>
-<p>Si tienes una suscripción activa, <strong>recuerda cancelarla en Google
-Play</strong>: borrar tus datos aquí no detiene un cobro que gestiona
-Google.</p>
+<p><strong>Solo tus entrenamientos:</strong> Configuración → <em>Privacidad y
+datos</em> → <em>Borrar mis entrenamientos</em>.</p>
+<p><strong>Todo, incluida tu cuenta y la copia en la nube:</strong>
+Configuración → <em>Mi cuenta</em> → <em>Eliminar cuenta</em> (o, si no
+iniciaste sesión, Configuración → <em>Privacidad y datos</em> → <em>Borrar mi
+cuenta y todos mis datos</em>). Elimina tu perfil, tu historial, tus marcas y
+el registro de tu compra del teléfono y de la nube, cierra tu sesión y
+desvincula tu cuenta de Google. La app queda como recién instalada.</p>
+<p>Pro es un pago único, así que no queda ningún cobro que cancelar. Si
+tenías una suscripción antigua, cancélala en Google Play: borrar tus datos
+aquí no detiene un cobro que gestiona Google.</p>
 <p><strong>Si prefieres pedirlo por escrito:</strong> escribe a
 <a href="mailto:oyolatapiagonzalo@gmail.com">oyolatapiagonzalo@gmail.com</a>
 desde la dirección con la que iniciaste sesión. Se borra en un plazo máximo de
@@ -352,7 +367,8 @@ versión y se cambiará la fecha del encabezado.</p>
 <a href="mailto:oyolatapiagonzalo@gmail.com">oyolatapiagonzalo@gmail.com</a></p>
 
 <footer>
-  © 2026 Fitness Coach AI · Última actualización: 24 de septiembre de 2026
+  © 2026 Fitness Coach AI · Última actualización: 22 de diciembre de 2026 ·
+  <a href="terminos/">Términos de uso</a>
 </footer>
 
 </div>
